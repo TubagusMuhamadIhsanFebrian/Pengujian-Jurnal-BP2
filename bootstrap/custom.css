@@ -1,0 +1,14 @@
+.text-brand { color: #1E3A5F !important; }
+.text-accent { color: #D97706 !important; }
+.bg-light-surface { background-color: #F8FAFC; }
+.bg-footer { background-color: #0F172A; }
+.btn-brand { background-color: #1E3A5F; color: #FFFFFF; border-color: #1E3A5F; }
+.btn-brand:hover { background-color: #152A45; color: #FFFFFF; }
+.btn-outline-brand { color: #1E3A5F; border-color: #1E3A5F; }
+.btn-outline-brand:hover { background-color: #1E3A5F; color: #FFFFFF; }
+.badge-brand { background-color: #E0F2FE; color: #1E3A5F; }
+.pill-amber { background-color: #FEF3C7; color: #92400E; font-weight: 600; }
+.link-amber { color: #FDE68A; }
+.section-head-max { max-width: 640px; }
+.contact-max { max-width: 720px; }
+.hero-heading { font-size: clamp(1.85rem, 3vw, 2.5rem); line-height: 1.2; }
