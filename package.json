@@ -1,0 +1,15 @@
+{
+  "name": "prototipe-riset-css-framework-sinta4",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated Lighthouse & Chrome CSS Coverage benchmark suite for SINTA 4 CSS Framework Research",
+  "scripts": {
+    "benchmark": "node scripts/run-benchmark.mjs"
+  },
+  "dependencies": {
+    "chrome-launcher": "^1.1.2",
+    "lighthouse": "^12.4.0",
+    "puppeteer-core": "^24.4.0"
+  }
+}
