@@ -1,0 +1,31 @@
+Versi,Profil_Perangkat,Uji_Ke,URL,DOM_Nodes,DOM_Nodes_Puppeteer_Awal,Kartu_Awal,Initial_Render_ms,FCP_Detik,LCP_Detik,CLS,TBT_ms,Speed_Index_Detik,Skor_Lighthouse,Search_Calls,Search_Exec_ms,Matched_Products,Rendered_After_Search,Timestamp_ISO,Lighthouse_Version
+Baseline,Mobile,1,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,55.4,1,1.52,0,313.5,1,93,12,316.5,84,84,2026-12-15T07:44:54.390Z,12.8.2
+Baseline,Mobile,2,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,36.2,0.95,0.95,0,419.5,1.02,90,12,253.5,84,84,2026-12-15T07:45:22.141Z,12.8.2
+Baseline,Mobile,3,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,72.6,1.32,1.9,0,742.5,2.3,81,12,334.8,84,84,2026-12-15T07:45:48.249Z,12.8.2
+Baseline,Mobile,4,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,51.7,0.82,0.91,0,822.5,1.16,81,12,288.1,84,84,2026-12-15T07:46:16.856Z,12.8.2
+Baseline,Mobile,5,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,49.5,0.93,0.93,0,331,1.15,93,12,282.4,84,84,2026-12-15T07:46:44.247Z,12.8.2
+Baseline,Desktop,1,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,63.5,1.44,1.48,0,8,1.44,90,12,329.8,84,84,2026-12-15T07:47:10.847Z,12.8.2
+Baseline,Desktop,2,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,63.2,0.35,0.41,0,12,0.54,100,12,374.6,84,84,2026-12-15T07:47:43.606Z,12.8.2
+Baseline,Desktop,3,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,41.9,0.96,1.05,0,8,0.96,97,12,315.6,84,84,2026-12-15T07:48:14.329Z,12.8.2
+Baseline,Desktop,4,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,58.2,1.2,1.27,0,14,1.2,94,12,284.5,84,84,2026-12-15T07:48:47.964Z,12.8.2
+Baseline,Desktop,5,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/baseline/,11113,11122,1000,60.9,1.75,1.8,0,6,1.75,84,12,251.5,84,84,2026-12-15T07:49:20.194Z,12.8.2
+Lazy Rendering,Mobile,1,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,13.9,1.28,1.28,0,22.5,1.28,100,12,35,84,24,2026-12-15T07:49:50.432Z,12.8.2
+Lazy Rendering,Mobile,2,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,22.3,0.96,1.95,0,237,1.65,95,12,32.9,84,24,2026-12-15T07:50:12.933Z,12.8.2
+Lazy Rendering,Mobile,3,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,29.6,0.93,0.93,0,55.5,0.93,100,12,31.3,84,24,2026-12-15T07:50:34.571Z,12.8.2
+Lazy Rendering,Mobile,4,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,16.4,0.92,0.99,0,17,0.92,100,12,37.5,84,24,2026-12-15T07:50:52.465Z,12.8.2
+Lazy Rendering,Mobile,5,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,13.6,0.95,1.51,0,11,0.95,100,12,43.7,84,24,2026-12-15T07:51:07.389Z,12.8.2
+Lazy Rendering,Desktop,1,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,10.8,0.27,0.43,0,0,0.4,100,12,40.1,84,24,2026-12-15T07:51:23.344Z,12.8.2
+Lazy Rendering,Desktop,2,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,14.5,0.26,0.41,0,0,0.44,100,12,38.2,84,24,2026-12-15T07:51:39.287Z,12.8.2
+Lazy Rendering,Desktop,3,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,11.8,0.41,0.5,0,0,0.5,100,12,39.1,84,24,2026-12-15T07:51:55.680Z,12.8.2
+Lazy Rendering,Desktop,4,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,27,0.3,0.41,0,0,0.42,100,12,35.7,84,24,2026-12-15T07:52:12.950Z,12.8.2
+Lazy Rendering,Desktop,5,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/lazy-rendering/,377,386,24,24.6,0.31,0.41,0,0,0.4,100,12,41.8,84,24,2026-12-15T07:52:30.085Z,12.8.2
+Full Optimasi,Mobile,1,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,12.3,0.89,1.51,0,0,0.89,100,1,3.8,84,24,2026-12-15T07:52:45.888Z,12.8.2
+Full Optimasi,Mobile,2,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,28.8,0.98,1.52,0,0,0.98,100,1,6.2,84,24,2026-12-15T07:53:04.173Z,12.8.2
+Full Optimasi,Mobile,3,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,11.1,0.79,0.87,0,108,0.83,99,1,5.6,84,24,2026-12-15T07:53:22.250Z,12.8.2
+Full Optimasi,Mobile,4,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,13.7,1.1,1.51,0,66,1.1,100,1,4.4,84,24,2026-12-15T07:53:42.255Z,12.8.2
+Full Optimasi,Mobile,5,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,16.2,0.84,1.75,0,214,1.04,96,1,7,84,24,2026-12-15T07:53:59.453Z,12.8.2
+Full Optimasi,Desktop,1,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,25.9,0.31,0.38,0,13,1.06,100,1,3.2,84,24,2026-12-15T07:54:17.202Z,12.8.2
+Full Optimasi,Desktop,2,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,17.7,0.28,0.42,0,0,0.36,100,1,3.6,84,24,2026-12-15T07:54:38.071Z,12.8.2
+Full Optimasi,Desktop,3,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,16.7,0.26,0.42,0,0,0.36,100,1,5.4,84,24,2026-12-15T07:54:54.273Z,12.8.2
+Full Optimasi,Desktop,4,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,26,0.29,0.41,0,2.5,0.42,100,1,5.1,84,24,2026-12-15T07:55:11.081Z,12.8.2
+Full Optimasi,Desktop,5,https://tubagusmuhamadihsanfebrian.github.io/Pengujian-Jurnal-BP2/full-optimasi/,377,386,24,13.5,0.32,0.46,0,5,0.44,100,1,3.6,84,24,2026-12-15T07:55:28.705Z,12.8.2
