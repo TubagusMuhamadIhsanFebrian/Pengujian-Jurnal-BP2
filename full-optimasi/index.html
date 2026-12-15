@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prototipe Katalog 1.000 Produk Kopi Nusantara Roastery (Versi Full Optimasi: defer, DocumentFragment, IntersectionObserver, dan Debouncing 300 ms).">
+  <title>Kopi Nusantara Roastery — Full Optimasi JS (1.000 Produk)</title>
+  <link rel="stylesheet" href="../pure-css/style.css">
+  <link rel="stylesheet" href="../shared/catalog.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">Kopi Nusantara</a>
+      <nav aria-label="Navigasi utama" class="nav-links">
+        <a href="#katalog">Katalog</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kontak" class="nav-cta">Hubungi Kami</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">Eksperimen JS Versi 3 • Full Optimasi</span>
+          <h1>Biji Kopi Nusantara Pilihan, Disangrai Segar untuk Setiap Seduhan</h1>
+          <p class="hero-desc">Katalog interaktif 1.000 varian kopi Arabika dan Fine Robusta dengan gabungan optimasi defer, DocumentFragment, progressive rendering 24 item awal (IntersectionObserver), serta debouncing 300 ms pada pencarian.</p>
+          <div class="hero-actions">
+            <a href="#katalog" class="btn-primary">Lihat Katalog</a>
+            <a href="#kontak" class="btn-secondary">Pesan Grosir</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="../assets/hero.webp" alt="Foto Kopi Nusantara Roastery" width="1200" height="800" class="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="katalog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Katalog 1.000 Produk Kopi</h2>
+          <p>Cari berdasarkan nama kopi, asal daerah, proses pascapanen, atau catatan rasa.</p>
+        </div>
+
+        <div class="toolbar">
+          <div>
+            <label for="search-input" class="sr-only">Cari produk kopi</label>
+            <input type="search" id="search-input" class="search-input" placeholder="Cari produk kopi (contoh: arabika gayo)..." autocomplete="off">
+          </div>
+          <div>
+            <label for="category-filter" class="sr-only">Filter kategori</label>
+            <select id="category-filter" class="category-select">
+              <option value="all">Semua Kategori</option>
+              <option value="Single Origin">Single Origin</option>
+              <option value="Honey Process">Honey Process</option>
+              <option value="Washed Process">Washed Process</option>
+              <option value="Natural Process">Natural Process</option>
+              <option value="Fine Robusta">Fine Robusta</option>
+              <option value="Espresso Blend">Espresso Blend</option>
+              <option value="Ready to Brew">Ready to Brew</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="status-bar">
+          <span id="result-status">Memuat katalog 1.000 produk...</span>
+          <span class="status-badge">Mode: Defer • DocumentFragment • Lazy 24/batch • Debounce 300ms</span>
+        </div>
+
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+        <div id="scroll-sentinel" class="sentinel" aria-hidden="true"></div>
+        <p id="load-indicator" class="load-indicator" hidden></p>
+      </div>
+    </section>
+
+    <section id="keunggulan" class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Keunggulan Roastery Kami</h2>
+          <p>Standar mutu terjaga mulai dari pemilihan ceri kopi hingga pengemasan siap kirim.</p>
+        </div>
+        <div class="three-col-grid">
+          <div class="feature-card">
+            <span class="feature-num">01</span>
+            <h3 class="feature-title">Sangrai Segar Setiap Pekan</h3>
+            <p class="feature-desc">Biji kopi disangrai dalam batch kecil agar aroma dan karakter rasa tetap optimal saat diterima pelanggan.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">02</span>
+            <h3 class="feature-title">Kemitraan Petani Lokal</h3>
+            <p class="feature-desc">Seluruh pasokan berasal langsung dari koperasi petani kopi di Aceh, Jawa, Bali, Sulawesi, hingga Papua.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num">03</span>
+            <h3 class="feature-title">Pengiriman Cepat &amp; Aman</h3>
+            <p class="feature-desc">Kemasan katup satu arah menjaga kesegaran biji kopi selama proses pengiriman ke seluruh Indonesia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimoni" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Testimoni Pelanggan</h2>
+          <p>Dipercaya oleh pemilik kedai kopi, barista, dan penikmat seduh manual di berbagai kota.</p>
+        </div>
+        <div class="three-col-grid">
+          <blockquote class="testi-card">
+            <p class="testi-quote">"Profil rasa Arabika Gayo dan House Blend-nya konsisten di setiap pengiriman. Sangat membantu operasional kedai kami."</p>
+            <footer class="testi-author">
+              <strong>Raka Pratama</strong>
+              <span>Pemilik Kedai Kopi, Bandung</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-card">
+            <p class="testi-quote">"Katalognya rapi, deskripsi proses pascapanennya jelas, dan kemasan 250 gramnya selalu sampai dalam kondisi segar."</p>
+            <footer class="testi-author">
+              <strong>Nadia Kusuma</strong>
+              <span>Home Brewer, Bogor</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testi-card">
+            <p class="testi-quote">"Ciwidey Honey dan Kerinci Natural punya tingkat kemanisan yang bersih untuk seduh manual V60."</p>
+            <footer class="testi-author">
+              <strong>Dimas Saputra</strong>
+              <span>Barista, Jakarta</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section section-muted">
+      <div class="container contact-wrap">
+        <div class="section-head">
+          <h2>Formulir Pemesanan &amp; Konsultasi</h2>
+          <p>Kirimkan kebutuhan kopi Anda untuk pemesanan ritel maupun pasokan rutin kedai.</p>
+        </div>
+        <form class="contact-form" action="#" method="get">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="varian">Varian Kopi Diminati</label>
+            <select id="varian" name="varian">
+              <option>Arabika Gayo Aceh (250g)</option>
+              <option>Arabika Kintamani Bali (250g)</option>
+              <option>House Blend Espresso (250g)</option>
+              <option>Paket Sample Kedai (1kg)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pesan">Catatan Pesanan</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan tingkat gilingan atau jumlah pesanan..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Kirim Permintaan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Kopi Nusantara Roastery. Prototipe Riset Performa JavaScript (Versi Full Optimasi).</p>
+      <a href="../index.html" class="footer-link">Kembali ke Hub Riset</a>
+    </div>
+  </footer>
+</body>
+</html>

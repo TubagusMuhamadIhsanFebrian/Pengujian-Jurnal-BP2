@@ -1,0 +1,142 @@
+window.__JS_BENCH__ = {
+  variant: 'baseline',
+  ready: false,
+  searchCalls: 0,
+  searchExecMs: 0,
+  initialRenderMs: 0,
+  renderedCount: 0,
+  matchedCount: 0,
+};
+
+function formatRupiah(num) {
+  return 'Rp ' + num.toLocaleString('id-ID');
+}
+
+function createProductCard(product) {
+  const article = document.createElement('article');
+  article.className = 'product-card';
+
+  const img = document.createElement('img');
+  img.src = '../' + product.image;
+  img.alt = product.name;
+  img.width = 600;
+  img.height = 400;
+  img.className = 'product-img';
+  img.loading = 'lazy';
+
+  const body = document.createElement('div');
+  body.className = 'product-body';
+
+  const top = document.createElement('div');
+  top.className = 'product-top';
+
+  const badge = document.createElement('span');
+  badge.className = 'badge';
+  badge.textContent = product.category;
+
+  const sku = document.createElement('span');
+  sku.className = 'product-sku';
+  sku.textContent = product.sku;
+
+  top.appendChild(badge);
+  top.appendChild(sku);
+
+  const title = document.createElement('h3');
+  title.className = 'product-title';
+  title.textContent = product.name;
+
+  const meta = document.createElement('p');
+  meta.className = 'product-meta';
+  meta.textContent = `${product.origin} • ${product.weight} • ${product.grind}`;
+
+  const footer = document.createElement('div');
+  footer.className = 'product-footer';
+
+  const price = document.createElement('span');
+  price.className = 'product-price';
+  price.textContent = formatRupiah(product.price);
+
+  const btn = document.createElement('a');
+  btn.href = '#kontak';
+  btn.className = 'btn-outline';
+  btn.textContent = 'Pesan';
+
+  footer.appendChild(price);
+  footer.appendChild(btn);
+
+  body.appendChild(top);
+  body.appendChild(title);
+  body.appendChild(meta);
+  body.appendChild(footer);
+
+  article.appendChild(img);
+  article.appendChild(body);
+  return article;
+}
+
+document.addEventListener('DOMContentLoaded', async () => {
+  const grid = document.getElementById('product-grid');
+  const searchInput = document.getElementById('search-input');
+  const categorySelect = document.getElementById('category-filter');
+  const resultStatus = document.getElementById('result-status');
+
+  let allProducts = [];
+
+  function renderAll(items) {
+    grid.innerHTML = '';
+    if (items.length === 0) {
+      const empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = 'Tidak ada produk kopi yang sesuai dengan pencarian Anda.';
+      grid.appendChild(empty);
+      window.__JS_BENCH__.renderedCount = 0;
+      window.__JS_BENCH__.matchedCount = 0;
+      resultStatus.textContent = 'Menampilkan 0 dari 1.000 produk.';
+      return;
+    }
+
+    // Baseline: append all matching cards directly to the DOM without DocumentFragment or progressive rendering
+    for (let i = 0; i < items.length; i++) {
+      grid.appendChild(createProductCard(items[i]));
+    }
+
+    window.__JS_BENCH__.renderedCount = items.length;
+    window.__JS_BENCH__.matchedCount = items.length;
+    resultStatus.textContent = `Menampilkan ${items.length} dari ${allProducts.length} produk.`;
+  }
+
+  function runSearch() {
+    const start = performance.now();
+    const query = searchInput.value.trim().toLowerCase();
+    const category = categorySelect.value;
+
+    const filtered = allProducts.filter((product) => {
+      if (category !== 'all' && product.category !== category) return false;
+      if (!query) return true;
+      const haystack = `${product.name} ${product.origin} ${product.category} ${product.notes} ${product.sku}`.toLowerCase();
+      return haystack.includes(query);
+    });
+
+    renderAll(filtered);
+    const elapsed = performance.now() - start;
+    window.__JS_BENCH__.searchCalls += 1;
+    window.__JS_BENCH__.searchExecMs += elapsed;
+  }
+
+  try {
+    const response = await fetch('../data/products.json');
+    allProducts = await response.json();
+
+    const t0 = performance.now();
+    renderAll(allProducts);
+    window.__JS_BENCH__.initialRenderMs = performance.now() - t0;
+    window.__JS_BENCH__.ready = true;
+  } catch (err) {
+    resultStatus.textContent = 'Gagal memuat data produk.';
+    console.error(err);
+  }
+
+  // Baseline: no debouncing on input event
+  searchInput.addEventListener('input', runSearch);
+  categorySelect.addEventListener('change', runSearch);
+});

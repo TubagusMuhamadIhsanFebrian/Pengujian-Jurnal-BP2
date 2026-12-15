@@ -3,48 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hub Prototipe Riset CSS Framework — SINTA 4</title>
+  <title>Hub Prototipe Riset Optimasi JavaScript — SINTA 4</title>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #F8FAFC; color: #0F172A; line-height: 1.6; }
-    .wrap { max-width: 860px; margin: 48px auto; padding: 0 20px; }
+    .wrap { max-width: 920px; margin: 48px auto; padding: 0 20px; }
     .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 28px; box-shadow: 0 4px 12px rgba(15,23,42,0.05); }
     h1 { margin: 0 0 8px; font-size: 1.75rem; color: #1E3A5F; }
     p.sub { margin: 0 0 24px; color: #475569; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
-    .item { display: block; text-decoration: none; color: inherit; border: 1px solid #CBD5E1; border-radius: 12px; padding: 18px; background: #FFFFFF; transition: border-color .15s; }
-    .item:hover { border-color: #1E3A5F; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .item { display: block; text-decoration: none; color: inherit; border: 1px solid #CBD5E1; border-radius: 12px; padding: 18px; background: #FFFFFF; transition: border-color .15s, transform .15s; }
+    .item:hover { border-color: #1E3A5F; transform: translateY(-2px); }
     .tag { display: inline-block; font-size: 0.75rem; font-weight: 700; color: #1E3A5F; background: #E0F2FE; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
     .item h2 { margin: 0 0 6px; font-size: 1.1rem; }
     .item p { margin: 0; font-size: 0.88rem; color: #64748B; }
     .note { background: #FEF3C7; color: #92400E; padding: 14px 16px; border-radius: 10px; font-size: 0.9rem; }
+    .meta { margin-top: 16px; font-size: 0.85rem; color: #64748B; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <div class="card">
-      <h1>Prototipe Riset Performa CSS Framework</h1>
-      <p class="sub">Eksperimen terkontrol dengan desain, konten, dan aset gambar 100% identik untuk pengujian ukuran file, <em>Unused CSS</em>, dan efisiensi <em>rendering</em> (<em>Core Web Vitals</em>).</p>
+      <h1>Prototipe Riset Optimasi Performa JavaScript</h1>
+      <p class="sub">Eksperimen terkontrol pada katalog <strong>1.000 produk Kopi Nusantara</strong> dengan tampilan, foto WebP, dan dataset JSON yang 100% identik untuk menguji dampak <em>defer</em>, <em>DocumentFragment</em>, <em>IntersectionObserver</em>, dan <em>debouncing</em>.</p>
       <div class="grid">
-        <a class="item" href="./pure-css/index.html">
-          <span class="tag">Versi 1</span>
-          <h2>Pure CSS</h2>
-          <p>CSS murni tulisan manual tanpa framework (baseline efisiensi).</p>
+        <a class="item" href="./baseline/">
+          <span class="tag">Versi 1 • Kontrol</span>
+          <h2>Baseline</h2>
+          <p>Render 1.000 kartu sekaligus tanpa <code>defer</code>, tanpa <code>DocumentFragment</code>, dan pencarian tanpa <em>debouncing</em>.</p>
         </a>
-        <a class="item" href="./bootstrap/index.html">
-          <span class="tag">Versi 2</span>
-          <h2>Bootstrap 5</h2>
-          <p>Framework berbasis komponen via CDN resmi Bootstrap 5.3.3.</p>
+        <a class="item" href="./lazy-rendering/">
+          <span class="tag">Versi 2 • Parsial</span>
+          <h2>Lazy Rendering</h2>
+          <p>Menggunakan <code>defer</code>, <code>DocumentFragment</code>, serta <em>progressive rendering</em> 24 item awal + <code>IntersectionObserver</code> (tanpa <em>debounce</em>).</p>
         </a>
-        <a class="item" href="./tailwind/index.html">
-          <span class="tag">Versi 3</span>
-          <h2>Tailwind CSS (Build)</h2>
-          <p>Framework utility-first hasil production build (purged &amp; minified).</p>
+        <a class="item" href="./full-optimasi/">
+          <span class="tag">Versi 3 • Penuh</span>
+          <h2>Full Optimasi</h2>
+          <p>Gabungan seluruh teknik <em>lazy rendering</em> ditambah <em>debouncing</em> 300 ms pada input pencarian real-time.</p>
         </a>
       </div>
       <div class="note">
-        <strong>Tips Pengujian:</strong> Uji masing-masing URL (<code>/pure-css/</code>, <code>/bootstrap/</code>, <code>/tailwind/</code>) secara terpisah di mode <em>Incognito</em> Chrome DevTools (<em>Disable Cache</em>) dan PageSpeed Insights sebanyak 5 kali per skenario.
+        <strong>Metodologi Pengujian:</strong> Uji ketiga URL (<code>/baseline/</code>, <code>/lazy-rendering/</code>, <code>/full-optimasi/</code>) secara live di GitHub Pages sebanyak 5x Mobile &amp; 5x Desktop (Google Lighthouse, fresh profile tanpa cache), dilengkapi simulasi pengetikan kata kunci <code>arabika gayo</code> (jeda 80 ms/karakter) menggunakan Puppeteer.
       </div>
+      <p class="meta">Dataset: <code>data/products.json</code> (1.000 produk) • Aset: 13 foto kopi WebP lokal (<code>assets/</code>).</p>
     </div>
   </div>
 </body>
